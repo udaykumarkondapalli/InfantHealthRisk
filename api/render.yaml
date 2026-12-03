@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: infant-health-api
+    env: python
+    buildCommand: "uv sync"
+    startCommand: "./start.sh"
+    plan: free
